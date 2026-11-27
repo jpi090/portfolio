@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>jpi444 — Web developer &amp; artist</title>
+  <meta name="description" content="Portfolio of jpi444: web developer and artist.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="seal" href="#top" aria-label="jpi444 home">
+      <span class="seal-top">jpi<i class="cursor" aria-hidden="true"></i></span>
+      <span class="seal-bot">444</span>
+    </a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#art">Art</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="mono kicker">Full stack developer · front-end specialist · artist</p>
+      <h1>I build things for the web<span class="cursor big" aria-hidden="true"></span><br>and draw the rest.</h1>
+      <p class="lede">Hi, I'm jpi444. I'm a full stack developer who specialises in front end: fast, careful interfaces, plus hand-made art on the side.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See the work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head"><span class="mono idx">01</span><h2>Work</h2></div>
+      <div class="grid work-grid">
+        <article class="card">
+          <div class="thumb t1"></div>
+          <h3>Project One</h3>
+          <p>A short line about what it is and what you did. Replace this text.</p>
+          <p class="mono tags">HTML · CSS · JS</p>
+        </article>
+        <article class="card">
+          <div class="thumb t2"></div>
+          <h3>Project Two</h3>
+          <p>A short line about what it is and what you did. Replace this text.</p>
+          <p class="mono tags">React · Node</p>
+        </article>
+        <article class="card">
+          <div class="thumb t3"></div>
+          <h3>Project Three</h3>
+          <p>A short line about what it is and what you did. Replace this text.</p>
+          <p class="mono tags">Design · Front-end</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="art" class="section light">
+      <div class="section-head"><span class="mono idx">02</span><h2>Art</h2></div>
+      <div class="grid art-grid">
+        <figure class="art a1"><figcaption>Untitled 01</figcaption></figure>
+        <figure class="art a2"><figcaption>Untitled 02</figcaption></figure>
+        <figure class="art a3"><figcaption>Untitled 03</figcaption></figure>
+        <figure class="art a4"><figcaption>Untitled 04</figcaption></figure>
+      </div>
+      <p class="mono note">Swap these tiles for your own images: set <code>background-image</code> in styles.css.</p>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head"><span class="mono idx">03</span><h2>About</h2></div>
+      <div class="about">
+        <p>I'm a full stack developer who specialises in front end. I care about interfaces that feel quick, look sharp and work for everyone, and I can build the back end behind them too. Outside of code, I draw and make art.</p>
+        <ul class="mono skills">
+          <li>Front end: HTML / CSS / JavaScript</li>
+          <li>Responsive, accessible UI</li>
+          <li>Back end &amp; APIs</li>
+          <li>Illustration &amp; sketching</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section light">
+      <div class="section-head"><span class="mono idx">04</span><h2>Contact</h2></div>
+      <p class="lede dark">Have a project or a drawing in mind? Say hello.</p>
+      <a class="btn primary big-btn" href="mailto:ibrahimjoseph485@gmail.com">ibrahimjoseph485@gmail.com</a>
+      <p class="mono links"><a href="https://instagram.com/jpi444" target="_blank" rel="noopener">Instagram @jpi444</a></p>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> jpi444</span>
+    <span>Full stack developer &amp; artist</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
