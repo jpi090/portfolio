@@ -11,7 +11,7 @@ import Skills from "@/components/Skills";
 import CopyEmail from "@/components/CopyEmail";
 import ContactForm from "@/components/ContactForm";
 import { Shape, Ring, Blob, Arch, Square, Dots, Curve, Wave } from "@/components/Shapes";
-import { PhoneIcon, GitHubIcon, InstagramIcon } from "@/components/Icons";
+import { PhoneIcon, GitHubIcon, InstagramIcon, DownloadIcon } from "@/components/Icons";
 
 export const revalidate = 3600;
 
@@ -100,12 +100,17 @@ export default async function Home() {
           <div className="contact-left">
             <h3 className="contact-title">Let's make something <em>imperfect</em>.</h3>
             <p className="lede dark">Got a project, an idea or a drawing in mind? I read every message.</p>
-            <p className="mono avail"><i className="dot" aria-hidden="true" /> Open to freelance &amp; collabs</p>
+            <p className="mono avail"><i className="dot" aria-hidden="true" /> Open to freelance &amp; collabs · {site.location}</p>
             <CopyEmail email={site.email} />
             <ul className="socials mono">
               <li><a className="social" href={`tel:${site.phone.tel}`}><PhoneIcon /> {site.phone.display}</a></li>
               <li><a className="social" href={site.github.url} target="_blank" rel="noopener noreferrer"><GitHubIcon /> {site.github.handle}</a></li>
               <li><a className="social" href={site.instagram.url} target="_blank" rel="noopener noreferrer"><InstagramIcon /> {site.instagram.handle}</a></li>
+            </ul>
+            <ul className="socials mono docs">
+              {site.docs.map((d) => (
+                <li key={d.label}><a className="social" href={d.file} download><DownloadIcon /> {d.label} (PDF)</a></li>
+              ))}
             </ul>
           </div>
           <ContactForm to={site.email} />

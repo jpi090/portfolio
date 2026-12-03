@@ -4,7 +4,12 @@ export const site = {
   roles: ["full stack developer", "front-end specialist", "artist"],
   tagline: "Web developer & artist",
   email: "ibrahimjoseph485@gmail.com",
-  phone: { display: "812-629-5489", tel: "+18126295489" },
+  phone: { display: "+234 812 629 5489", tel: "+2348126295489" },
+  location: "Abuja, Nigeria",
+  docs: [
+    { label: "Resume", file: "/joseph-p-ibrahim-resume.pdf", note: "2 pages" },
+    { label: "CV", file: "/joseph-p-ibrahim-cv.pdf", note: "4 pages" },
+  ],
   github: { handle: "jpi090", url: "https://github.com/jpi090" },
   instagram: { handle: "@jpi444", url: "https://instagram.com/jpi444" },
   intro:
