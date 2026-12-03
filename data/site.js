@@ -57,6 +57,11 @@ export const site = {
 
 };
 
+// Optional: force a specific image for a repo. Put the file in /public/work/ and map the
+// lowercase repo name to it, e.g. { alongride: "/work/alongride.png" }.
+// Otherwise the site looks for preview.png/.jpg/.webp in the repo root, then screenshots the live site.
+export const projectImages = {};
+
 // Add, remove or edit projects here. Each one gets its own page at /work/<slug>.
 export const projects = [
   {
@@ -99,8 +104,8 @@ export const projects = [
 
 // Add real images by putting files in /public/art and setting `image: "/art/file.jpg"`.
 export const art = [
-  { id: 1, title: "Untitled 01", image: "", bg: "#C8F031" },
-  { id: 2, title: "Untitled 02", image: "", bg: "repeating-linear-gradient(0deg, #0E0E10 0 2px, transparent 2px 12px), #F4F1EA" },
-  { id: 3, title: "Untitled 03", image: "", bg: "radial-gradient(circle at 30% 30%, #C8F031, #0E0E10 70%)" },
-  { id: 4, title: "Untitled 04", image: "", bg: "conic-gradient(from 90deg, #0E0E10, #3b3b42, #C8F031, #0E0E10)" },
+  { id: 1, title: "Untitled 01", category: "Illustration", description: "Placeholder. Replace with your own artwork and write a line about it.", image: "", bg: "#C8F031" },
+  { id: 2, title: "Untitled 02", category: "Sketch", description: "Placeholder. Replace with your own artwork and write a line about it.", image: "", bg: "repeating-linear-gradient(0deg, #0E0E10 0 2px, transparent 2px 12px), #F4F1EA" },
+  { id: 3, title: "Untitled 03", category: "Portrait", description: "Placeholder. Replace with your own artwork and write a line about it.", image: "", bg: "radial-gradient(circle at 30% 30%, #C8F031, #0E0E10 70%)" },
+  { id: 4, title: "Untitled 04", category: "Illustration", description: "Placeholder. Replace with your own artwork and write a line about it.", image: "", bg: "conic-gradient(from 90deg, #0E0E10, #3b3b42, #C8F031, #0E0E10)" },
 ];

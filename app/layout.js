@@ -1,6 +1,8 @@
 import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Intro from "@/components/Intro";
+import ScrollEffects from "@/components/ScrollEffects";
 import { site } from "@/data/site";
 import "./globals.css";
 
@@ -16,6 +18,9 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${grotesk.variable} ${mono.variable}`}>
       <body>
+        <ScrollEffects />
+        <Intro />
+        <noscript><style>{".hero .rv{opacity:1!important;transform:none!important;animation:none!important}.draw{stroke-dashoffset:0!important;animation:none!important}.mask-w>span{transform:none!important}.reveal{opacity:1!important;transform:none!important}.intro{display:none!important}"}</style></noscript>
         <Header />
         {children}
         <Footer />

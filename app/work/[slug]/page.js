@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Thumb from "@/components/Thumb";
 import { getProjects, getReadme } from "@/lib/github";
 
 export const revalidate = 3600;
@@ -28,9 +29,7 @@ export default async function ProjectPage({ params }) {
       <Link href="/#work" className="mono back">← All work</Link>
       <h1>{p.title}</h1>
       <p className="mono tags">{p.tags.join(" · ")} · {p.year}</p>
-      <div className="hero-thumb" style={{ background: p.gradient }}>
-        <span className="thumb-letter" aria-hidden="true">{p.title[0]}</span>
-      </div>
+      <Thumb className="hero-thumb" project={p} />
       <p className="lede">{p.description || p.summary}</p>
       <div className="cta">
         {p.link && <a className="btn primary" href={p.link} target="_blank" rel="noopener noreferrer">Live site ↗</a>}

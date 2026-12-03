@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import Thumb from "./Thumb";
 
 export default function WorkGrid({ projects }) {
   const tags = ["All", ...new Set(projects.flatMap((p) => p.tags))];
@@ -24,9 +25,7 @@ export default function WorkGrid({ projects }) {
       <div className="grid work-grid">
         {shown.map((p) => (
           <Link key={p.slug} href={`/work/${p.slug}`} className="card">
-            <div className="thumb" style={{ background: p.gradient }}>
-              <span className="thumb-letter" aria-hidden="true">{p.title[0]}</span>
-            </div>
+            <Thumb className="thumb" project={p} />
             <h3>{p.title}</h3>
             <p>{p.summary}</p>
             <p className="mono tags">{p.tags.join(" · ")}</p>

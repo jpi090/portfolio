@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import SkillIcon from "./SkillIcons";
 
 const CMD = "skills --list";
 
@@ -51,7 +52,8 @@ export default function Skills({ groups }) {
                     onMouseLeave={() => setNote("hover a skill")}
                     onBlur={() => setNote("hover a skill")}
                   >
-                    {name}
+                    <span className="sk-w">{name}</span>
+                    <SkillIcon name={name} />
                   </button>
                 </li>
               ))}
